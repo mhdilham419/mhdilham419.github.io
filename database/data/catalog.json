@@ -1,0 +1,286 @@
+{
+  "company": {
+    "name": "MM Rent & Tour",
+    "tagline": "Partner Liburan & Rental Mobil Terpercaya di Sumatera Barat",
+    "whatsapp_number": "6281275012539",
+    "phone_display": "+62 812-7501-2539",
+    "email": "halo@mmrentandtour.com",
+    "address": "Jl. Soekarno Hatta No. 45, Kota Bukittinggi, Sumatera Barat",
+    "hours": "Setiap Hari, 07.00 – 22.00 WIB",
+    "instagram": "@mmrentandtour"
+  },
+  "packages": [
+    {
+      "slug": "paket-wisata-bukittinggi-harau-2h1m",
+      "title": "Explore Bukittinggi & Lembah Harau 2H1M",
+      "location": "Bukittinggi • Lembah Harau • Batusangkar",
+      "duration": "2 Hari 1 Malam",
+      "duration_key": "2h1m",
+      "category": "private-trip",
+      "category_label": "Private Trip",
+      "price": 1150000,
+      "price_label": "Rp 1.150.000",
+      "unit": "/pax (min. 4 pax)",
+      "rating": "4.9",
+      "reviews_count": 128,
+      "badge": "Terlaris",
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80",
+      "summary": "Nikmati pesona Ngarai Sianok, Jam Gadang, tebing megah Lembah Harau, dan Istana Basa Pagaruyung dengan armada nyaman dan guide lokal.",
+      "highlights": ["Jam Gadang & Ngarai Sianok", "Air Terjun Lembah Harau", "Istana Basa Pagaruyung", "Dokumentasi Foto & Video"],
+      "includes": [
+        "Transportasi AC (Avanza / Innova sesuai jumlah peserta)",
+        "Driver sekaligus Local Guide berpengalaman",
+        "Hotel bintang 3 di Bukittinggi (1 malam, sekamar berdua)",
+        "Sarapan 1x & makan siang/malam sesuai program",
+        "Tiket masuk objek wisata & parkir",
+        "Dokumentasi foto & video selama trip"
+      ],
+      "excludes": [
+        "Tiket pesawat PP menuju Bandara Minangkabau (PDG)",
+        "Pengeluaran pribadi & oleh-oleh",
+        "Tipping driver/guide (sukarela)"
+      ],
+      "itinerary": [
+        {
+          "day": "Hari 1",
+          "title": "Penjemputan Bandara – Lembah Anai – Bukittinggi",
+          "activities": "Penjemputan di Bandara Internasional Minangkabau, singgah di Air Terjun Lembah Anai, makan siang di Padang Panjang, eksplorasi Ngarai Sianok, Lobang Jepang, dan Jam Gadang. Check-in hotel & istirahat."
+        },
+        {
+          "day": "Hari 2",
+          "title": "Lembah Harau – Kelok 9 – Pagaruyung – Pengantaran",
+          "activities": "Sarapan di hotel, perjalanan ke Lembah Harau & Jembatan Kelok 9, mengunjungi Istana Basa Pagaruyung, belanja oleh-oleh khas Minang, lalu pengantaran kembali ke bandara/hotel."
+        }
+      ]
+    },
+    {
+      "slug": "paket-wisata-sumbar-lengkap-4h3m",
+      "title": "Grand Tour Sumatera Barat & Pulau Mandeh 4H3M",
+      "location": "Padang • Mandeh • Bukittinggi • Alahan Panjang",
+      "duration": "4 Hari 3 Malam",
+      "duration_key": "4h3m",
+      "category": "private-trip",
+      "category_label": "Private Trip",
+      "price": 2450000,
+      "price_label": "Rp 2.450.000",
+      "unit": "/pax (min. 4 pax)",
+      "rating": "5.0",
+      "reviews_count": 94,
+      "badge": "Rekomendasi",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80",
+      "summary": "Kombinasi lengkap wisata pulau Mandeh (snorkeling & boat hopping), pegunungan Bukittinggi, hingga danau kembar Alahan Panjang.",
+      "highlights": ["Island Hopping Kawasan Mandeh", "Danau Kembar & Kebun Teh", "Lembah Harau & Kelok 9", "Kuliner Otentik Minang"],
+      "includes": [
+        "Mobil pariwisata + BBM + Driver profesional",
+        "Hotel 3 malam (Padang, Bukittinggi, Alahan Panjang)",
+        "Sewa kapal wisata & alat snorkeling di Kawasan Mandeh",
+        "Makan sesuai itinerary & air mineral harian",
+        "Tiket wisata & dokumentasi drone/kamera"
+      ],
+      "excludes": [
+        "Tiket pesawat PP",
+        "Asuransi perjalanan pribadi",
+        "Belanja pribadi"
+      ],
+      "itinerary": [
+        {"day": "Hari 1", "title": "Padang City Tour – Pantai Air Manis", "activities": "Penjemputan bandara, Masjid Raya Sumatera Barat, Kota Tua Padang, dan sunset di Pantai Air Manis."},
+        {"day": "Hari 2", "title": "Full Day Wisata Bahari Kawasan Mandeh", "activities": "Menuju Pelabuhan Carocok/Mandeh, boat hopping ke Pulau Sironjong, snorkeling, dan santap siang di pulau."},
+        {"day": "Hari 3", "title": "Alahan Panjang – Danau Diatas – Bukittinggi", "activities": "Menikmati udara sejuk kebun teh Alahan Panjang, Danau Kembar, lalu melanjutkan perjalanan menuju Bukittinggi."},
+        {"day": "Hari 4", "title": "Lembah Harau – Pagaruyung – Drop Bandara", "activities": "Wisata Lembah Harau, Kelok 9, Istana Pagaruyung, dan pengantaran ke bandara."}
+      ]
+    },
+    {
+      "slug": "paket-corporate-gathering-3h2m",
+      "title": "Corporate Outing & Family Gathering 3H2M",
+      "location": "Bukittinggi • Payakumbuh • Danau Singkarak",
+      "duration": "3 Hari 2 Malam",
+      "duration_key": "3h2m",
+      "category": "group-tour",
+      "category_label": "Group / Corporate",
+      "price": 1650000,
+      "price_label": "Rp 1.650.000",
+      "unit": "/pax (min. 15 pax)",
+      "rating": "4.9",
+      "reviews_count": 61,
+      "badge": "Group Favorit",
+      "image": "https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=900&q=80",
+      "summary": "Dirancang khusus untuk rombongan kantor, komunitas, atau keluarga besar lengkap dengan fun games, gala dinner, dan bus/Hiace.",
+      "highlights": ["Hiace / Bus Pariwisata", "Fun Games & Ice Breaking", "Gala Dinner & Live Akustik", "Spanduk & Dokumentasi Drone"],
+      "includes": [
+        "Armada Hiace Premio / Medium Bus Pariwisata",
+        "Akomodasi hotel 2 malam (twin share)",
+        "Sesi outbound / team building + MC pemandu",
+        "1x Gala Dinner dengan hiburan musik",
+        "Dokumentasi foto, video recap, dan spanduk grup"
+      ],
+      "excludes": [
+        "Tiket pesawat/transportasi asal kota",
+        "Kebutuhan pribadi peserta"
+      ],
+      "itinerary": [
+        {"day": "Hari 1", "title": "Kedatangan – Wisata Alam – Check-in", "activities": "Penjemputan rombongan, Lembah Anai, makan siang bersama, dan check-in hotel di Bukittinggi."},
+        {"day": "Hari 2", "title": "Team Building – Lembah Harau – Gala Dinner", "activities": "Sesi fun games di alam terbuka Lembah Harau, wisata Kelok 9, dan malam keakraban Gala Dinner."},
+        {"day": "Hari 3", "title": "Danau Singkarak – Pusat Oleh-Oleh – Kepulangan", "activities": "Menyusuri tepi Danau Singkarak, belanja oleh-oleh, dan pengantaran ke bandara."}
+      ]
+    },
+    {
+      "slug": "open-trip-akhir-pekan-mandeh-1-hari",
+      "title": "One Day Trip Eksotis Pulau Mandeh",
+      "location": "Padang • Kawasan Wisata Mandeh",
+      "duration": "1 Hari Penuh",
+      "duration_key": "1h",
+      "category": "open-trip",
+      "category_label": "Open Trip",
+      "price": 380000,
+      "price_label": "Rp 380.000",
+      "unit": "/pax",
+      "rating": "4.8",
+      "reviews_count": 210,
+      "badge": "Hemat",
+      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=80",
+      "summary": "Berangkat setiap akhir pekan! Jelajahi Raja Ampat-nya Sumatera Barat dalam satu hari penuh termasuk kapal, makan siang, dan dokumentasi underwater.",
+      "highlights": ["Snorkeling & Cliff Jumping", "Makan Siang Seafood", "Foto Underwater GoPro", "Tanpa Minimal Kuota"],
+      "includes": [
+        "Transportasi PP dari titik kumpul Kota Padang",
+        "Kapal wisata jelajah pulau + pelampung",
+        "Alat snorkeling & dokumentasi underwater",
+        "Makan siang kotak + buah segar"
+      ],
+      "excludes": [
+        "Transportasi menuju titik kumpul Padang",
+        "Peralatan mandi pribadi"
+      ],
+      "itinerary": [
+        {"day": "07.30 – 17.00", "title": "Jelajah Pulau Sironjong, Setan & Hutan Mangrove", "activities": "Berkumpul di Padang, menuju dermaga Mandeh, cliff jumping di Sironjong Ketek, snorkeling di Pulau Cubadak, makan siang, dan kembali sore hari."}
+      ]
+    }
+  ],
+  "cars": [
+    {
+      "name": "Honda Brio RS",
+      "type": "city-car",
+      "type_label": "City Car",
+      "transmission": "Matic / Manual",
+      "seats": "4 Penumpang",
+      "price_driver": "Rp 550.000",
+      "price_self": "Rp 350.000",
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=80",
+      "features": ["Irit BBM", "AC Dingin", "Cocok untuk pasangan / solo"]
+    },
+    {
+      "name": "Toyota Avanza / Daihatsu Xenia",
+      "type": "mpv",
+      "type_label": "Family MPV",
+      "transmission": "Manual / Matic",
+      "seats": "6–7 Penumpang",
+      "price_driver": "Rp 650.000",
+      "price_self": "Rp 400.000",
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80",
+      "features": ["Unit Tahun Muda", "Bagasi Luas", "Driver Hafal Rute Wisata"]
+    },
+    {
+      "name": "Toyota Innova Reborn",
+      "type": "premium-mpv",
+      "type_label": "Premium MPV",
+      "transmission": "Matic / Diesel",
+      "seats": "6–7 Penumpang",
+      "price_driver": "Rp 900.000",
+      "price_self": "Hubungi Admin",
+      "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80",
+      "features": ["Suspensi Nyaman", "Kabin Senyap", "Cocok Perjalanan Dinas & VIP"]
+    },
+    {
+      "name": "Toyota Hiace Commuter / Premio",
+      "type": "minibus",
+      "type_label": "Rombongan",
+      "transmission": "Manual",
+      "seats": "12–14 Penumpang",
+      "price_driver": "Rp 1.450.000",
+      "price_self": "Sudah Termasuk Driver",
+      "image": "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80",
+      "features": ["Full AC & Audio", "Reklining Seat", "Ideal Rombongan Keluarga"]
+    }
+  ],
+  "glampings": [
+    {
+      "name": "Alahan Panjang Lakeside Glamping",
+      "location": "Tepi Danau Diatas, Solok",
+      "capacity": "2–4 Orang / Tenda",
+      "price": "Rp 850.000 / malam",
+      "image": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=900&q=80",
+      "perks": ["View langsung danau & kabut pagi", "Sarapan & BBQ malam tersedia", "Kamar mandi dalam air hangat"]
+    },
+    {
+      "name": "Harau Valley Cliff Glamping",
+      "location": "Lembah Harau, Payakumbuh",
+      "capacity": "2–4 Orang / Tenda",
+      "price": "Rp 780.000 / malam",
+      "image": "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=900&q=80",
+      "perks": ["Dikelilingi tebing granit & sawah", "Api unggun malam hari", "Dekat spot air terjun"]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rizky Pratama",
+      "origin": "Jakarta Selatan",
+      "trip": "Paket 4H3M Sumbar & Mandeh",
+      "quote": "Driver sangat ramah dan hafal spot kuliner enak di Bukittinggi. Mobil Innova bersih dan wangi, itinerary fleksibel mengikuti anak-anak."
+    },
+    {
+      "name": "Nadia Putri",
+      "origin": "Bandung",
+      "trip": "Glamping Alahan Panjang + Sewa Brio",
+      "quote": "Booking lewat WhatsApp cepat sekali responsnya. Pengalaman glamping di tepi danau benar-benar berkesan, serasa di luar negeri."
+    },
+    {
+      "name": "PT Sinar Mandiri",
+      "origin": "Pekanbaru",
+      "trip": "Corporate Outing 3H2M (28 Orang)",
+      "quote": "Acara gathering kantor berjalan rapi dari penjemputan sampai gala dinner. Tim dokumentasi juga sangat membantu!"
+    }
+  ],
+  "posts": [
+    {
+      "slug": "5-rekomendasi-kuliner-wajib-di-bukittinggi",
+      "title": "5 Rekomendasi Kuliner Wajib Dicoba Saat Liburan ke Bukittinggi",
+      "category": "Kuliner",
+      "date": "18 November 2026",
+      "read_time": "4 menit baca",
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Mulai dari Nasi Kapau di Pasar Lereng hingga Katupek Pitalah hangat di pagi hari, ini daftar kuliner autentik yang wajib masuk itinerary Anda.",
+      "content": [
+        "Berlibur ke Bukittinggi belum lengkap tanpa mencicipi kekayaan cita rasa Minangkabau langsung dari daerah asalnya.",
+        "1. Nasi Kapau Uni Cah / Pasar Lereng: Ciri khasnya ada pada gulai tambusu, gulai nangka muda, dan sambal lado hijau yang segar.",
+        "2. Itiak Lado Mudo Koto Gadang: Bebek empuk yang dimasak dengan cabai hijau giling dan rempah khas, nikmat disantap dengan pemandangan Ngarai Sianok.",
+        "3. Teh Talua & Pisang Kapik: Cocok dinikmati sore hari di sekitar Jam Gadang saat udara Bukittinggi mulai sejuk."
+      ]
+    },
+    {
+      "slug": "panduan-waktu-terbaik-wisata-ke-pulau-mandeh",
+      "title": "Panduan Waktu Terbaik Berkunjung & Snorkeling di Kawasan Mandeh",
+      "category": "Tips Travel",
+      "date": "10 November 2026",
+      "read_time": "5 menit baca",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Ingin air laut sebening kaca dan ombak tenang saat island hopping di Pulau Mandeh? Simak bulan terbaik dan perlengkapan yang perlu dibawa.",
+      "content": [
+        "Kawasan Wisata Bahari Terpadu Mandeh di Pesisir Selatan menawarkan perairan tenang yang dikelilingi gugusan pulau hijau.",
+        "Waktu terbaik untuk berkunjung adalah pagi hari mulai pukul 08.00 WIB saat angin laut masih tenang dan cahaya matahari ideal untuk foto bawah air.",
+        "Pastikan Anda membawa dry bag, sunblock ramah terumbu karang, dan alas kaki anti-slip jika berencana naik ke puncak Pulau Sironjong."
+      ]
+    },
+    {
+      "slug": "tips-memilih-rental-mobil-untuk-liburan-keluarga",
+      "title": "Tips Memilih Rental Mobil yang Nyaman untuk Rute Pegunungan Sumbar",
+      "category": "Rental & Transport",
+      "date": "02 November 2026",
+      "read_time": "3 menit baca",
+      "image": "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=800&q=80",
+      "excerpt": "Medan jalan berkelok seperti Kelok 9 dan Sitinjau Lauik membutuhkan kondisi kendaraan prima serta pengemudi berpengalaman.",
+      "content": [
+        "Rute wisata di Sumatera Barat memadukan pesisir pantai dan perbukitan dengan tanjakan cukup curam.",
+        "Untuk keluarga berjumlah 4–6 orang dengan banyak koper, Toyota Innova Reborn atau Avanza keluaran terbaru dengan driver lokal sangat disarankan agar perjalanan tetap santai dan aman."
+      ]
+    }
+  ]
+}
