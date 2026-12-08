@@ -45,7 +45,7 @@
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900" x-data="{ mobileMenu: false }">
     <div id="top-loader" aria-hidden="true" class="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-brand-500 via-accent-400 to-emerald-400 z-50 pointer-events-none"></div>
-    <div class="bg-amber-100 border-b border-amber-200 text-amber-950 text-[11px] sm:text-xs py-1 sm:py-1.5 px-3 sm:px-4 text-center font-medium">
+    <div class="hidden sm:block bg-amber-100 border-b border-amber-200 text-amber-950 text-[11px] sm:text-xs py-1 sm:py-1.5 px-3 sm:px-4 text-center font-medium">
         Mode Preview Prototype Statis<span class="hidden sm:inline"> — Struktur Laravel Blade &amp; Controller sudah disiapkan di folder <code class="font-bold">resources/views/</code> &amp; <code class="font-bold">app/</code></span>.
     </div>
 
@@ -65,16 +65,21 @@
 
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-16 md:h-20">
-                <a href="index.html" class="flex items-center gap-2.5 group">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-600 to-teal-700 text-white flex items-center justify-center font-extrabold text-lg shadow-sm group-hover:scale-105 transition">
-                        MM
-                    </div>
-                    <div>
-                        <span class="block font-extrabold text-slate-900 leading-none text-base md:text-lg">MM Rent &amp; Tour</span>
-                        <span class="block text-[11px] font-medium text-brand-700 tracking-wide mt-0.5">EXPLORE SUMATERA BARAT</span>
-                    </div>
-                </a>
+            <div class="flex items-center justify-between h-14 md:h-20 gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                    <a href="index.html" aria-label="Kembali ke Beranda" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-brand-50 hover:text-brand-700 shrink-0 transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 19l-7-7 7-7"/></svg>
+                    </a>
+                    <a href="index.html" class="flex items-center gap-2.5 group min-w-0">
+                        <div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-gradient-to-br from-brand-600 to-teal-700 text-white flex items-center justify-center font-extrabold text-base md:text-lg shadow-sm group-hover:scale-105 transition shrink-0">
+                            MM
+                        </div>
+                        <div class="truncate">
+                            <span class="block font-extrabold text-slate-900 leading-none text-sm sm:text-base md:text-lg truncate">MM Rent &amp; Tour</span>
+                            <span class="block text-[10px] md:text-[11px] font-medium text-brand-700 tracking-wide mt-0.5 truncate">EXPLORE SUMATERA BARAT</span>
+                        </div>
+                    </a>
+                </div>
 
                 <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
                     <a href="index.html" class="hover:text-brand-600 transition">Beranda</a>
@@ -116,14 +121,18 @@
 
     <main>
         <script id="catalog-packages" type="application/json">[{"slug":"paket-wisata-bukittinggi-harau-2h1m","title":"Explore Bukittinggi \u0026 Lembah Harau 2H1M","location":"Bukittinggi • Lembah Harau • Batusangkar","duration":"2 Hari 1 Malam","duration_key":"2h1m","category":"private-trip","category_label":"Private Trip","price":1150000,"price_label":"Rp 1.150.000","unit":"/pax (min. 4 pax)","rating":"4.9","reviews_count":128,"badge":"Terlaris","image":"https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format\u0026fit=crop\u0026w=900\u0026q=80","summary":"Nikmati pesona Ngarai Sianok, Jam Gadang, tebing megah Lembah Harau, dan Istana Basa Pagaruyung dengan armada nyaman dan guide lokal.","highlights":["Jam Gadang \u0026 Ngarai Sianok","Air Terjun Lembah Harau","Istana Basa Pagaruyung","Dokumentasi Foto \u0026 Video"],"includes":["Transportasi AC (Avanza / Innova sesuai jumlah peserta)","Driver sekaligus Local Guide berpengalaman","Hotel bintang 3 di Bukittinggi (1 malam, sekamar berdua)","Sarapan 1x \u0026 makan siang/malam sesuai program","Tiket masuk objek wisata \u0026 parkir","Dokumentasi foto \u0026 video selama trip"],"excludes":["Tiket pesawat PP menuju Bandara Minangkabau (PDG)","Pengeluaran pribadi \u0026 oleh-oleh","Tipping driver/guide (sukarela)"],"itinerary":[{"day":"Hari 1","title":"Penjemputan Bandara – Lembah Anai – Bukittinggi","activities":"Penjemputan di Bandara Internasional Minangkabau, singgah di Air Terjun Lembah Anai, makan siang di Padang Panjang, eksplorasi Ngarai Sianok, Lobang Jepang, dan Jam Gadang. Check-in hotel \u0026 istirahat."},{"day":"Hari 2","title":"Lembah Harau – Kelok 9 – Pagaruyung – Pengantaran","activities":"Sarapan di hotel, perjalanan ke Lembah Harau \u0026 Jembatan Kelok 9, mengunjungi Istana Basa Pagaruyung, belanja oleh-oleh khas Minang, lalu pengantaran kembali ke bandara/hotel."}]},{"slug":"paket-wisata-sumbar-lengkap-4h3m","title":"Grand Tour Sumatera Barat \u0026 Pulau Mandeh 4H3M","location":"Padang • Mandeh • Bukittinggi • Alahan Panjang","duration":"4 Hari 3 Malam","duration_key":"4h3m","category":"private-trip","category_label":"Private Trip","price":2450000,"price_label":"Rp 2.450.000","unit":"/pax (min. 4 pax)","rating":"5.0","reviews_count":94,"badge":"Rekomendasi","image":"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format\u0026fit=crop\u0026w=900\u0026q=80","summary":"Kombinasi lengkap wisata pulau Mandeh (snorkeling \u0026 boat hopping), pegunungan Bukittinggi, hingga danau kembar Alahan Panjang.","highlights":["Island Hopping Kawasan Mandeh","Danau Kembar \u0026 Kebun Teh","Lembah Harau \u0026 Kelok 9","Kuliner Otentik Minang"],"includes":["Mobil pariwisata + BBM + Driver profesional","Hotel 3 malam (Padang, Bukittinggi, Alahan Panjang)","Sewa kapal wisata \u0026 alat snorkeling di Kawasan Mandeh","Makan sesuai itinerary \u0026 air mineral harian","Tiket wisata \u0026 dokumentasi drone/kamera"],"excludes":["Tiket pesawat PP","Asuransi perjalanan pribadi","Belanja pribadi"],"itinerary":[{"day":"Hari 1","title":"Padang City Tour – Pantai Air Manis","activities":"Penjemputan bandara, Masjid Raya Sumatera Barat, Kota Tua Padang, dan sunset di Pantai Air Manis."},{"day":"Hari 2","title":"Full Day Wisata Bahari Kawasan Mandeh","activities":"Menuju Pelabuhan Carocok/Mandeh, boat hopping ke Pulau Sironjong, snorkeling, dan santap siang di pulau."},{"day":"Hari 3","title":"Alahan Panjang – Danau Diatas – Bukittinggi","activities":"Menikmati udara sejuk kebun teh Alahan Panjang, Danau Kembar, lalu melanjutkan perjalanan menuju Bukittinggi."},{"day":"Hari 4","title":"Lembah Harau – Pagaruyung – Drop Bandara","activities":"Wisata Lembah Harau, Kelok 9, Istana Pagaruyung, dan pengantaran ke bandara."}]},{"slug":"paket-corporate-gathering-3h2m","title":"Corporate Outing \u0026 Family Gathering 3H2M","location":"Bukittinggi • Payakumbuh • Danau Singkarak","duration":"3 Hari 2 Malam","duration_key":"3h2m","category":"group-tour","category_label":"Group / Corporate","price":1650000,"price_label":"Rp 1.650.000","unit":"/pax (min. 15 pax)","rating":"4.9","reviews_count":61,"badge":"Group Favorit","image":"https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format\u0026fit=crop\u0026w=900\u0026q=80","summary":"Dirancang khusus untuk rombongan kantor, komunitas, atau keluarga besar lengkap dengan fun games, gala dinner, dan bus/Hiace.","highlights":["Hiace / Bus Pariwisata","Fun Games \u0026 Ice Breaking","Gala Dinner \u0026 Live Akustik","Spanduk \u0026 Dokumentasi Drone"],"includes":["Armada Hiace Premio / Medium Bus Pariwisata","Akomodasi hotel 2 malam (twin share)","Sesi outbound / team building + MC pemandu","1x Gala Dinner dengan hiburan musik","Dokumentasi foto, video recap, dan spanduk grup"],"excludes":["Tiket pesawat/transportasi asal kota","Kebutuhan pribadi peserta"],"itinerary":[{"day":"Hari 1","title":"Kedatangan – Wisata Alam – Check-in","activities":"Penjemputan rombongan, Lembah Anai, makan siang bersama, dan check-in hotel di Bukittinggi."},{"day":"Hari 2","title":"Team Building – Lembah Harau – Gala Dinner","activities":"Sesi fun games di alam terbuka Lembah Harau, wisata Kelok 9, dan malam keakraban Gala Dinner."},{"day":"Hari 3","title":"Danau Singkarak – Pusat Oleh-Oleh – Kepulangan","activities":"Menyusuri tepi Danau Singkarak, belanja oleh-oleh, dan pengantaran ke bandara."}]},{"slug":"open-trip-akhir-pekan-mandeh-1-hari","title":"One Day Trip Eksotis Pulau Mandeh","location":"Padang • Kawasan Wisata Mandeh","duration":"1 Hari Penuh","duration_key":"1h","category":"open-trip","category_label":"Open Trip","price":380000,"price_label":"Rp 380.000","unit":"/pax","rating":"4.8","reviews_count":210,"badge":"Hemat","image":"https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format\u0026fit=crop\u0026w=900\u0026q=80","summary":"Berangkat setiap akhir pekan! Jelajahi Raja Ampat-nya Sumatera Barat dalam satu hari penuh termasuk kapal, makan siang, dan dokumentasi underwater.","highlights":["Snorkeling \u0026 Cliff Jumping","Makan Siang Seafood","Foto Underwater GoPro","Tanpa Minimal Kuota"],"includes":["Transportasi PP dari titik kumpul Kota Padang","Kapal wisata jelajah pulau + pelampung","Alat snorkeling \u0026 dokumentasi underwater","Makan siang kotak + buah segar"],"excludes":["Transportasi menuju titik kumpul Padang","Peralatan mandi pribadi"],"itinerary":[{"day":"07.30 – 17.00","title":"Jelajah Pulau Sironjong, Setan \u0026 Hutan Mangrove","activities":"Berkumpul di Padang, menuju dermaga Mandeh, cliff jumping di Sironjong Ketek, snorkeling di Pulau Cubadak, makan siang, dan kembali sore hari."}]}]</script>
-<section class="bg-brand-900 text-white py-12">
+<section class="bg-brand-900 text-white py-6 sm:py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <span class="text-xs font-bold uppercase tracking-wider text-accent-400">Katalog Tour</span>
-        <h1 class="text-3xl font-extrabold mt-1">Paket Wisata Sumatera Barat</h1>
-        <p class="text-sm text-emerald-100 mt-2 max-w-2xl">Pilih paket private trip, open trip akhir pekan, hingga corporate gathering dengan itinerary yang siap disesuaikan.</p>
+        <a href="index.html" class="inline-flex items-center gap-1.5 text-xs font-semibold text-white/90 hover:text-white bg-white/10 hover:bg-white/20 border border-white/15 px-3 py-1.5 rounded-lg mb-3 sm:mb-4 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+            <span>Kembali ke Beranda</span>
+        </a>
+        <span class="block text-[11px] sm:text-xs font-bold uppercase tracking-wider text-accent-400">Katalog Tour</span>
+        <h1 class="text-xl sm:text-3xl font-extrabold mt-0.5 sm:mt-1">Paket Wisata Sumatera Barat</h1>
+        <p class="text-xs sm:text-sm text-emerald-100 mt-1.5 sm:mt-2 max-w-2xl">Pilih paket private trip, open trip akhir pekan, hingga corporate gathering dengan itinerary yang siap disesuaikan.</p>
     </div>
 </section>
-<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10"
+<section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10"
          x-data="{
             packages: JSON.parse(document.getElementById('catalog-packages').textContent),
             q: new URLSearchParams(window.location.search).get('q') || '',
@@ -141,61 +150,61 @@
                 });
             }
          }">
-    <div class="bg-white rounded-2xl border border-slate-200 p-4 mb-8 grid grid-cols-1 md:grid-cols-4 gap-3 shadow-sm">
-        <input type="text" x-model="q" placeholder="Cari destinasi (mis. Mandeh, Harau)..." class="rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:border-brand-600 focus:outline-none">
-        <select x-model="kategori" class="rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:border-brand-600 focus:outline-none">
+    <div class="bg-white rounded-2xl border border-slate-200 p-3 sm:p-4 mb-5 sm:mb-8 grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3 shadow-sm">
+        <input type="text" x-model="q" placeholder="Cari destinasi (mis. Mandeh, Harau)..." class="col-span-2 md:col-span-1 rounded-xl border border-slate-200 px-3.5 py-2.5 text-xs sm:text-sm focus:border-brand-600 focus:outline-none">
+        <select x-model="kategori" class="rounded-xl border border-slate-200 px-3 py-2.5 text-xs sm:text-sm focus:border-brand-600 focus:outline-none">
             <option value="semua">Semua Kategori</option>
             <option value="private-trip">Private Trip</option>
             <option value="open-trip">Open Trip</option>
             <option value="group-tour">Group / Corporate</option>
         </select>
-        <select x-model="durasi" class="rounded-xl border border-slate-200 px-3.5 py-2.5 text-sm focus:border-brand-600 focus:outline-none">
+        <select x-model="durasi" class="rounded-xl border border-slate-200 px-3 py-2.5 text-xs sm:text-sm focus:border-brand-600 focus:outline-none">
             <option value="semua">Semua Durasi</option>
             <option value="1h">1 Hari</option>
             <option value="2h1m">2 Hari 1 Malam</option>
             <option value="3h2m">3 Hari 2 Malam</option>
             <option value="4h3m">4 Hari 3 Malam</option>
         </select>
-        <button type="button" @click="q=''; kategori='semua'; durasi='semua'" class="bg-slate-900 hover:bg-brand-700 text-white font-bold rounded-xl py-2.5 px-4 text-sm transition">
+        <button type="button" @click="q=''; kategori='semua'; durasi='semua'" class="col-span-2 md:col-span-1 bg-slate-900 hover:bg-brand-700 text-white font-bold rounded-xl py-2.5 px-4 text-xs sm:text-sm transition">
             Reset Filter
         </button>
     </div>
 
     <template x-if="filtered.length === 0">
-        <div class="bg-white rounded-2xl border border-slate-200 p-10 text-center">
-            <p class="font-bold text-slate-900">Paket tidak ditemukan untuk filter tersebut.</p>
-            <button @click="q=''; kategori='semua'; durasi='semua'" class="mt-3 text-sm font-bold text-brand-700 hover:underline">Reset semua filter</button>
+        <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 text-center">
+            <p class="font-bold text-sm sm:text-base text-slate-900">Paket tidak ditemukan untuk filter tersebut.</p>
+            <button @click="q=''; kategori='semua'; durasi='semua'" class="mt-3 text-xs sm:text-sm font-bold text-brand-700 hover:underline">Reset semua filter</button>
         </div>
     </template>
 
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
         <template x-for="pkg in filtered" :key="pkg.slug">
             <article class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
-                <div class="relative h-52 bg-gradient-to-br from-brand-700 to-teal-900 overflow-hidden">
+                <div class="relative h-40 sm:h-52 bg-gradient-to-br from-brand-700 to-teal-900 overflow-hidden">
                     <img :src="pkg.image" :alt="pkg.title" onerror="this.style.display='none'" class="w-full h-full object-cover">
-                    <div class="absolute top-3 left-3 flex items-center gap-2">
-                        <span class="bg-white/95 text-brand-900 text-xs font-bold px-3 py-1 rounded-full shadow-sm" x-text="pkg.duration"></span>
-                        <span x-show="pkg.badge" class="bg-accent-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full shadow-sm" x-text="pkg.badge"></span>
+                    <div class="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 flex items-center gap-1.5 sm:gap-2">
+                        <span class="bg-white/95 text-brand-900 text-[11px] sm:text-xs font-bold px-2.5 py-0.5 sm:px-3 sm:py-1 rounded-full shadow-sm" x-text="pkg.duration"></span>
+                        <span x-show="pkg.badge" class="hidden sm:inline-block bg-accent-500 text-slate-950 text-xs font-bold px-3 py-1 rounded-full shadow-sm" x-text="pkg.badge"></span>
                     </div>
-                    <div class="absolute bottom-3 right-3 bg-slate-900/75 text-white text-xs font-semibold px-2.5 py-1 rounded-lg">
-                        ★ <span x-text="pkg.rating"></span> (<span x-text="pkg.reviews_count"></span>)
+                    <div class="absolute bottom-2.5 right-2.5 sm:bottom-3 sm:right-3 bg-slate-900/75 text-white text-[11px] sm:text-xs font-semibold px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-lg">
+                        ★ <span x-text="pkg.rating"></span> <span class="hidden sm:inline">(<span x-text="pkg.reviews_count"></span>)</span>
                     </div>
                 </div>
-                <div class="p-5 flex-1 flex flex-col">
-                    <p class="text-xs font-semibold text-brand-700 mb-1" x-text="pkg.category_label + ' • ' + pkg.location"></p>
-                    <h3 class="text-lg font-bold text-slate-900 leading-snug mb-2">
+                <div class="p-4 sm:p-5 flex-1 flex flex-col">
+                    <p class="text-[11px] sm:text-xs font-semibold text-brand-700 mb-1 truncate" x-text="pkg.location"></p>
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-2">
                         <a :href="'detail-paket.html?slug=' + pkg.slug" class="hover:text-brand-700 transition" x-text="pkg.title"></a>
                     </h3>
-                    <p class="text-sm text-slate-600 line-clamp-2 mb-4" x-text="pkg.summary"></p>
-                    <div class="mt-auto pt-4 border-t border-slate-100 flex items-center justify-between gap-3">
+                    <p class="hidden sm:block text-sm text-slate-600 line-clamp-2 mb-4" x-text="pkg.summary"></p>
+                    <div class="mt-auto pt-3 sm:pt-4 border-t border-slate-100 flex items-center justify-between gap-2 sm:gap-3">
                         <div>
-                            <span class="block text-[11px] text-slate-500">Mulai dari</span>
-                            <span class="text-lg font-extrabold text-brand-700" x-text="pkg.price_label"></span>
-                            <span class="text-xs text-slate-500" x-text="pkg.unit"></span>
+                            <span class="hidden sm:block text-[11px] text-slate-500">Mulai dari</span>
+                            <span class="text-base sm:text-lg font-extrabold text-brand-700" x-text="pkg.price_label"></span>
+                            <span class="text-[11px] sm:text-xs text-slate-500" x-text="pkg.unit"></span>
                         </div>
-                        <div class="flex items-center gap-2 shrink-0">
-                            <a :href="'https://wa.me/6281275012539?text=' + encodeURIComponent('Halo MM Rent & Tour, saya tertarik dengan paket wisata *' + pkg.title + '* (' + pkg.duration + ' - ' + pkg.price_label + '). Mohon info ketersediaan dan detail pemesanannya.')" target="_blank" class="inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3 py-2.5 rounded-xl transition">💬 WA</a>
-                            <a :href="'detail-paket.html?slug=' + pkg.slug" class="inline-flex items-center justify-center bg-slate-900 hover:bg-brand-700 text-white text-xs font-bold px-3.5 py-2.5 rounded-xl transition">Lihat Detail</a>
+                        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                            <a :href="'https://wa.me/6281275012539?text=' + encodeURIComponent('Halo MM Rent & Tour, saya tertarik dengan paket wisata *' + pkg.title + '* (' + pkg.duration + ' - ' + pkg.price_label + '). Mohon info ketersediaan dan detail pemesanannya.')" target="_blank" class="inline-flex items-center justify-center bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-2.5 py-2 sm:px-3 sm:py-2.5 rounded-xl transition">💬 <span class="hidden sm:inline ml-1">WA</span></a>
+                            <a :href="'detail-paket.html?slug=' + pkg.slug" class="inline-flex items-center justify-center bg-slate-900 hover:bg-brand-700 text-white text-xs font-bold px-3 py-2 sm:px-3.5 sm:py-2.5 rounded-xl transition">Detail<span class="hidden sm:inline">&nbsp;Paket</span></a>
                         </div>
                     </div>
                 </div>
@@ -205,27 +214,27 @@
 </section>
     </main>
 
-    <footer class="bg-slate-900 text-slate-300 mt-12 sm:mt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 grid grid-cols-2 lg:grid-cols-4 gap-7 sm:gap-10">
-            <div class="col-span-2 lg:col-span-1">
-                <div class="flex items-center gap-2.5 mb-3 sm:mb-4">
-                    <div class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-extrabold">MM</div>
-                    <span class="font-extrabold text-white text-lg">MM Rent &amp; Tour</span>
+    <footer class="bg-slate-900 text-slate-300 mt-8 sm:mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10">
+            <div class="sm:col-span-2 lg:col-span-1">
+                <div class="flex items-center gap-2.5 mb-2.5 sm:mb-4">
+                    <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-extrabold text-sm sm:text-base">MM</div>
+                    <span class="font-extrabold text-white text-base sm:text-lg">MM Rent &amp; Tour</span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
                     Penyedia paket wisata Sumatera Barat, pengalaman glamping alam, serta sewa mobil terpercaya dengan driver lokal berpengalaman.
                 </p>
             </div>
             <div>
-                <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Layanan Kami</h3>
+                <h3 class="text-white font-bold text-sm sm:text-base mb-2.5 sm:mb-4">Layanan Kami</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm">
                     <li><a href="paket-wisata.html" class="hover:text-brand-400 transition">Paket Wisata Private &amp; Open Trip</a></li>
                     <li><a href="rental-mobil.html" class="hover:text-brand-400 transition">Rental Mobil &amp; Bus Pariwisata</a></li>
                     <li><a href="glamping.html" class="hover:text-brand-400 transition">Glamping Danau &amp; Lembah</a></li>
-                    <li><a href="paket-wisata.html?kategori=group-tour" class="hover:text-brand-400 transition">Corporate Gathering &amp; Outing</a></li>
+                    <li class="hidden sm:list-item"><a href="paket-wisata.html?kategori=group-tour" class="hover:text-brand-400 transition">Corporate Gathering &amp; Outing</a></li>
                 </ul>
             </div>
-            <div>
+            <div class="hidden sm:block">
                 <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Informasi</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm">
                     <li><a href="blog.html" class="hover:text-brand-400 transition">Blog &amp; Panduan Wisata</a></li>
@@ -233,24 +242,25 @@
                     <li><a href="paket-wisata.html" class="hover:text-brand-400 transition">Cara Pemesanan &amp; Syarat</a></li>
                 </ul>
             </div>
-            <div class="col-span-2 lg:col-span-1">
-                <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Kontak Resmi</h3>
+            <div>
+                <h3 class="text-white font-bold text-sm sm:text-base mb-2.5 sm:mb-4">Kontak Resmi</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm text-slate-400">
-                    <li>📍 Jl. Soekarno Hatta No. 45, Kota Bukittinggi, Sumatera Barat</li>
+                    <li class="hidden sm:list-item">📍 Jl. Soekarno Hatta No. 45, Kota Bukittinggi, Sumatera Barat</li>
                     <li><a href="https://wa.me/6281275012539?text=Halo%20MM%20Rent%20%26%20Tour%2C%20saya%20ingin%20bertanya%20mengenai%20layanan%20paket%20wisata%20dan%20rental%20mobil." target="_blank" class="hover:text-brand-400 transition">📞 +62 812-7501-2539</a></li>
-                    <li>✉️ halo@mmrentandtour.com</li>
+                    <li class="hidden sm:list-item">✉️ halo@mmrentandtour.com</li>
                     <li>📸 Instagram: @mmrentandtour</li>
                 </ul>
             </div>
         </div>
-        <div class="border-t border-slate-800 pt-5 pb-20 sm:pb-6 px-4 text-center text-xs text-slate-500">
-            &copy; 2026 MM Rent &amp; Tour. Prototype Kerangka Website Travel berbasis Laravel.
+        <div class="border-t border-slate-800 pt-4 pb-16 sm:pb-6 px-4 text-center text-[11px] sm:text-xs text-slate-500">
+            &copy; 2026 MM Rent &amp; Tour<span class="hidden sm:inline">. Prototype Kerangka Website Travel berbasis Laravel</span>.
         </div>
     </footer>
 
     <a href="https://wa.me/6281275012539?text=Halo%20MM%20Rent%20%26%20Tour%2C%20saya%20mau%20tanya%20info%20paket%20wisata%20%2F%20rental%20mobil." target="_blank"
-       class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-full shadow-lg shadow-emerald-900/20 transition transform hover:-translate-y-0.5">
-        <span>💬 Chat WhatsApp</span>
+       class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex items-center gap-1.5 sm:gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-full shadow-lg shadow-emerald-900/20 transition transform hover:-translate-y-0.5">
+        <span class="sm:hidden">💬 WhatsApp</span>
+        <span class="hidden sm:inline">💬 Chat WhatsApp</span>
     </a>
 </body>
 </html>

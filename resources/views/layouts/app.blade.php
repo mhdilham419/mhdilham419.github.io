@@ -111,17 +111,33 @@
     <!-- Main Navbar -->
     <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-14 md:h-20">
-                <!-- Logo -->
-                <a href="{{ route('home') }}" class="flex items-center gap-2.5 group">
-                    <div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-gradient-to-br from-brand-600 to-teal-700 text-white flex items-center justify-center font-extrabold text-base md:text-lg shadow-sm group-hover:scale-105 transition">
-                        MM
-                    </div>
-                    <div>
-                        <span class="block font-extrabold text-slate-900 leading-none text-sm sm:text-base md:text-lg">MM Rent &amp; Tour</span>
-                        <span class="block text-[10px] md:text-[11px] font-medium text-brand-700 tracking-wide mt-0.5">EXPLORE SUMATERA BARAT</span>
-                    </div>
-                </a>
+            <div class="flex items-center justify-between h-14 md:h-20 gap-2">
+                <div class="flex items-center gap-2 min-w-0">
+                    @if(!request()->routeIs('home'))
+                        @php
+                            $mobileBackUrl = request()->routeIs('packages.show')
+                                ? route('packages.index')
+                                : (request()->routeIs('blog.show') ? route('blog.index') : route('home'));
+                        @endphp
+                        <a href="{{ $mobileBackUrl }}"
+                           aria-label="Kembali"
+                           class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl border border-slate-200 bg-slate-50 text-slate-700 hover:bg-brand-50 hover:text-brand-700 shrink-0 transition">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                        </a>
+                    @endif
+                    <!-- Logo -->
+                    <a href="{{ route('home') }}" class="flex items-center gap-2.5 group min-w-0">
+                        <div class="w-9 h-9 md:w-10 md:h-10 rounded-xl bg-gradient-to-br from-brand-600 to-teal-700 text-white flex items-center justify-center font-extrabold text-base md:text-lg shadow-sm group-hover:scale-105 transition shrink-0">
+                            MM
+                        </div>
+                        <div class="truncate">
+                            <span class="block font-extrabold text-slate-900 leading-none text-sm sm:text-base md:text-lg truncate">MM Rent &amp; Tour</span>
+                            <span class="block text-[10px] md:text-[11px] font-medium text-brand-700 tracking-wide mt-0.5 truncate">EXPLORE SUMATERA BARAT</span>
+                        </div>
+                    </a>
+                </div>
 
                 <!-- Desktop Navigation -->
                 <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
@@ -180,27 +196,27 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-slate-900 text-slate-300 mt-12 sm:mt-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 grid grid-cols-2 lg:grid-cols-4 gap-7 sm:gap-10">
-            <div class="col-span-2 lg:col-span-1">
-                <div class="flex items-center gap-2.5 mb-3 sm:mb-4">
-                    <div class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-extrabold">MM</div>
-                    <span class="font-extrabold text-white text-lg">MM Rent &amp; Tour</span>
+    <footer class="bg-slate-900 text-slate-300 mt-8 sm:mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-10">
+            <div class="sm:col-span-2 lg:col-span-1">
+                <div class="flex items-center gap-2.5 mb-2.5 sm:mb-4">
+                    <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-extrabold text-sm sm:text-base">MM</div>
+                    <span class="font-extrabold text-white text-base sm:text-lg">MM Rent &amp; Tour</span>
                 </div>
                 <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
                     Penyedia paket wisata Sumatera Barat, pengalaman glamping alam, serta sewa mobil terpercaya dengan driver lokal berpengalaman.
                 </p>
             </div>
             <div>
-                <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Layanan Kami</h3>
+                <h3 class="text-white font-bold text-sm sm:text-base mb-2.5 sm:mb-4">Layanan Kami</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm">
                     <li><a href="{{ route('packages.index') }}" class="hover:text-brand-400 transition">Paket Wisata Private &amp; Open Trip</a></li>
                     <li><a href="{{ route('rentals.index') }}" class="hover:text-brand-400 transition">Rental Mobil &amp; Bus Pariwisata</a></li>
                     <li><a href="{{ route('glamping.index') }}" class="hover:text-brand-400 transition">Glamping Danau &amp; Lembah</a></li>
-                    <li><a href="{{ route('packages.index', ['kategori' => 'group-tour']) }}" class="hover:text-brand-400 transition">Corporate Gathering &amp; Outing</a></li>
+                    <li class="hidden sm:list-item"><a href="{{ route('packages.index', ['kategori' => 'group-tour']) }}" class="hover:text-brand-400 transition">Corporate Gathering &amp; Outing</a></li>
                 </ul>
             </div>
-            <div>
+            <div class="hidden sm:block">
                 <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Informasi</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm">
                     <li><a href="{{ route('blog.index') }}" class="hover:text-brand-400 transition">Blog &amp; Panduan Wisata</a></li>
@@ -208,30 +224,31 @@
                     <li><a href="{{ route('packages.index') }}" class="hover:text-brand-400 transition">Cara Pemesanan &amp; Syarat</a></li>
                 </ul>
             </div>
-            <div class="col-span-2 lg:col-span-1">
-                <h3 class="text-white font-bold text-sm sm:text-base mb-3 sm:mb-4">Kontak Resmi</h3>
+            <div>
+                <h3 class="text-white font-bold text-sm sm:text-base mb-2.5 sm:mb-4">Kontak Resmi</h3>
                 <ul class="space-y-2 sm:space-y-2.5 text-xs sm:text-sm text-slate-400">
-                    <li>📍 {{ $company['address'] }}</li>
+                    <li class="hidden sm:list-item">📍 {{ $company['address'] }}</li>
                     <li>
                         <a href="{{ $waBase }}?text={{ urlencode('Halo MM Rent & Tour, saya ingin bertanya mengenai layanan paket wisata dan rental mobil.') }}" target="_blank" class="hover:text-brand-400 transition">
                             📞 {{ $company['phone_display'] }}
                         </a>
                     </li>
-                    <li>✉️ {{ $company['email'] }}</li>
+                    <li class="hidden sm:list-item">✉️ {{ $company['email'] }}</li>
                     <li>📸 Instagram: {{ $company['instagram'] }}</li>
                 </ul>
             </div>
         </div>
-        <div class="border-t border-slate-800 pt-5 pb-20 sm:pb-6 px-4 text-center text-xs text-slate-500">
-            &copy; {{ date('Y') }} {{ $company['name'] }}. Prototype Kerangka Website Travel berbasis Laravel.
+        <div class="border-t border-slate-800 pt-4 pb-16 sm:pb-6 px-4 text-center text-[11px] sm:text-xs text-slate-500">
+            &copy; {{ date('Y') }} {{ $company['name'] }}<span class="hidden sm:inline">. Prototype Kerangka Website Travel berbasis Laravel</span>.
         </div>
     </footer>
 
     <!-- Floating WhatsApp Button -->
     <a href="{{ $waBase }}?text={{ urlencode('Halo MM Rent & Tour, saya mau tanya info paket wisata / rental mobil.') }}"
        target="_blank"
-       class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-full shadow-lg shadow-emerald-900/20 transition transform hover:-translate-y-0.5">
-        <span>💬 Chat WhatsApp</span>
+       class="fixed bottom-4 right-4 sm:bottom-5 sm:right-5 z-50 inline-flex items-center gap-1.5 sm:gap-2 bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-full shadow-lg shadow-emerald-900/20 transition transform hover:-translate-y-0.5">
+        <span class="sm:hidden">💬 WhatsApp</span>
+        <span class="hidden sm:inline">💬 Chat WhatsApp</span>
     </a>
 
     <script>
